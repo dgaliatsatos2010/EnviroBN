@@ -1,14 +1,20 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "envirobn-transition"
 version = "1.0.0rc1"
 description = "Four-state Bayesian transition estimator for PM2.5 research"
 readme = "README.md"
+authors = [{name = "Dimitrios Galiatsatos"}]
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24"]
 keywords = ["Bayesian", "PM2.5", "air quality", "transfer learning", "probabilistic forecasting"]
 classifiers = ["Development Status :: 4 - Beta", "Intended Audience :: Science/Research", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering"]
+[project.urls]
+Repository = "https://github.com/dgaliatsatos2010/EnviroBN"
+
 [tool.setuptools]
 packages = ["envirobn"]
