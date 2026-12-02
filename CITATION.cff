@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "EnviroBN: Bayesian Transition Modelling for PM2.5 Forecasting"
+type: software
+authors:
+  - family-names: Galiatsatos
+    given-names: Dimitrios
+version: 1.0.0rc1
+license: MIT
+repository-code: "https://github.com/dgaliatsatos2010/EnviroBN"
+abstract: "A NumPy-based four-state conditional transition estimator for next-day PM2.5 concentrations, with static and temporal conditional probability tables and optional source-informed pseudocount transfer. Research software accompanying a comparative study of transportability and negative transfer across three monitoring archives. Not an operational air-quality warning or health-risk system."
+keywords:
+  - Bayesian modelling
+  - PM2.5
+  - air quality forecasting
+  - transfer learning
+  - negative transfer
