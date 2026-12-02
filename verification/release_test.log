@@ -1,0 +1,25 @@
+test_all_outcome_boundaries (test_properties.Properties.test_all_outcome_boundaries) ... ok
+test_batch_single_parity (test_properties.Properties.test_batch_single_parity) ... ok
+test_empty_predict (test_properties.Properties.test_empty_predict) ... ok
+test_empty_train_rejected (test_properties.Properties.test_empty_train_rejected) ... ok
+test_misalignment (test_properties.Properties.test_misalignment) ... ok
+test_no_future_argument_at_inference (test_properties.Properties.test_no_future_argument_at_inference) ... ok
+test_no_source_does_not_inherit_previous_fit (test_properties.Properties.test_no_source_does_not_inherit_previous_fit) ... ok
+test_permutation_invariance (test_properties.Properties.test_permutation_invariance) ... ok
+test_repeated_fit_determinism (test_properties.Properties.test_repeated_fit_determinism) ... ok
+test_source_immutability (test_properties.Properties.test_source_immutability) ... ok
+test_sparse_single_class_and_empty_cells (test_properties.Properties.test_sparse_single_class_and_empty_cells) ... ok
+test_unfitted_source (test_properties.Properties.test_unfitted_source) ... ok
+test_aggregate (test_transition.TestTransition.test_aggregate) ... ok
+test_bounds (test_transition.TestTransition.test_bounds) ... ok
+test_formula (test_transition.TestTransition.test_formula) ... ok
+test_no_fit (test_transition.TestTransition.test_no_fit) ... ok
+test_probability (test_transition.TestTransition.test_probability) ... ok
+test_reject_invalid (test_transition.TestTransition.test_reject_invalid) ... ok
+test_source (test_transition.TestTransition.test_source) ... ok
+test_static (test_transition.TestTransition.test_static) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.013s
+
+OK

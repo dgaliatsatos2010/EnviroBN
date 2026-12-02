@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/EnviroBN_release_review/EnviroBN_repository
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: envirobn-transition
+  Building wheel for envirobn-transition (pyproject.toml): started
+  Building wheel for envirobn-transition (pyproject.toml): finished with status 'done'
+  Created wheel for envirobn-transition: filename=envirobn_transition-1.0.0rc1-py3-none-any.whl size=4526 sha256=325ad3e584daaff089bdc442e754e872690c7c0413cb41197c0beefdd2363586
+  Stored in directory: /tmp/pip-ephem-wheel-cache-zvkuo9_w/wheels/5e/4e/a0/62c67370ec7393127ca9f668f54ffa9baa67b80adc7c5b8c80
+Successfully built envirobn-transition
