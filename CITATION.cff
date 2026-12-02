@@ -8,6 +8,12 @@ authors:
 version: 1.0.0rc1
 license: MIT
 repository-code: "https://github.com/dgaliatsatos2010/EnviroBN"
+url: "https://github.com/dgaliatsatos2010/EnviroBN/releases/tag/v1.0.0rc1"
+date-released: 2026-12-02
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24758115"
+    description: "Zenodo repository DOI displayed by the GitHub integration; version-specific DOI not yet independently verified."
 abstract: "A NumPy-based four-state conditional transition estimator for next-day PM2.5 concentrations, with static and temporal conditional probability tables and optional source-informed pseudocount transfer. Research software accompanying a comparative study of transportability and negative transfer across three monitoring archives. Not an operational air-quality warning or health-risk system."
 keywords:
   - Bayesian modelling
