@@ -8,4 +8,4 @@ The numerical estimator is unchanged. Twenty local unit/property tests passed ag
 
 ## Scope and limitations
 
-This code-only prerelease does not include third-party monitoring archives, prediction archives or the unpublished article. It is not a general Bayesian-network structure learner or an operational warning system. No claim of universal superiority or guaranteed transfer benefit is made. Author attribution, software license, version-specific DOI and final release publication are pending approval; no PyPI upload has been made.
+This code-only prerelease does not include third-party monitoring archives, prediction archives or the unpublished article. It is not a general Bayesian-network structure learner or an operational warning system. No claim of universal superiority or guaranteed transfer benefit is made. Software author: Dimitrios Galiatsatos. Software license: MIT. Version-specific DOI and final release publication remain pending; no PyPI upload has been made.
