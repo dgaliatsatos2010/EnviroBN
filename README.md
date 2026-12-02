@@ -38,4 +38,4 @@ Raw or derived monitoring data, manuscript files and prediction archives are del
 
 ## Citation and licensing
 
-Author list, release license and archival DOI are pending confirmation. No permanent DOI has been minted and no package has been uploaded to PyPI. See `docs/PUBLICATION_CHECKLIST.md` before any formal release. The source code is supplied for review; do not infer an open-source license from the fact that the source is available.
+The software author is Dimitrios Galiatsatos. Source code is distributed under the MIT license (see [LICENSE](LICENSE)). Cite using [CITATION.cff](CITATION.cff). The version-specific archival DOI and PyPI upload are pending. The MIT license covers the software, not third-party monitoring data or the unpublished manuscript. See `docs/PUBLICATION_CHECKLIST.md` before formal release.
