@@ -1,6 +1,8 @@
 # EnviroBN Transition
 
-Research release candidate `1.0.0rc1` — source available for review; no formal release yet. Companion software for *Temporal Bayesian Transition Modelling of PM2.5 Exceedances: Transportability and Negative Transfer across Three Monitoring Archives* (manuscript in preparation).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24758115.svg)](https://doi.org/10.5281/zenodo.24758115)
+
+Research release candidate `1.0.0rc1` — [published GitHub release](https://github.com/dgaliatsatos2010/EnviroBN/releases/tag/v1.0.0rc1). Companion software for *Temporal Bayesian Transition Modelling of PM2.5 Exceedances: Transportability and Negative Transfer across Three Monitoring Archives* (manuscript in preparation).
 
 EnviroBN is a NumPy-only fixed-structure, four-state conditional transition estimator. It is not a general Bayesian-network structure learner, causal model, operational air-quality warning service, or health-risk calculator. It provides positive conditional probabilities and optional source-informed pseudocount borrowing. Neither general predictive superiority nor benefits of transfer in every environment are established.
 
@@ -38,4 +40,4 @@ Raw or derived monitoring data, manuscript files and prediction archives are del
 
 ## Citation and licensing
 
-The software author is Dimitrios Galiatsatos. Source code is distributed under the MIT license (see [LICENSE](LICENSE)). Cite using [CITATION.cff](CITATION.cff). The version-specific archival DOI and PyPI upload are pending. The MIT license covers the software, not third-party monitoring data or the unpublished manuscript. See `docs/PUBLICATION_CHECKLIST.md` before formal release.
+The software author is Dimitrios Galiatsatos. Source code is distributed under the MIT license (see [LICENSE](LICENSE)). Cite using [CITATION.cff](CITATION.cff). Zenodo displays the repository DOI [10.5281/zenodo.24758115](https://doi.org/10.5281/zenodo.24758115). For reproducibility, use the tagged release `v1.0.0rc1`; the exact version-specific Zenodo DOI has not yet been independently verified. PyPI upload is pending. The MIT license covers the software, not third-party monitoring data or the unpublished manuscript. See `docs/PUBLICATION_CHECKLIST.md` before formal release.
